@@ -1,0 +1,9 @@
+
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #ffffff; color: #00274e; }
+header { text-align: center; padding: 40px; background: #00274e; color: white; }
+.slogan { font-style: italic; margin-bottom: 20px; }
+.btn { display: inline-block; padding: 12px 20px; background: white; color: #00274e; 
+       text-decoration: none; border-radius: 5px; font-weight: bold; }
+section { padding: 40px; }
+h2 { border-left: 5px solid #00274e; padding-left: 10px; }
+footer { background: #00274e; color: white; text-align: center; padding: 15px;}
